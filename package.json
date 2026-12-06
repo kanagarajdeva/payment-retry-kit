@@ -1,0 +1,23 @@
+{
+  "name": "payment-retry-kit",
+  "version": "0.1.0",
+  "description": "Resilient retry logic with exponential backoff for payment APIs.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "retry",
+    "payment",
+    "backoff",
+    "resilience",
+    "stripe"
+  ],
+  "author": "Deepasri Kanagaraj",
+  "license": "MIT"
+}
