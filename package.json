@@ -1,6 +1,6 @@
 {
   "name": "payment-retry-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Resilient retry logic with exponential backoff for payment APIs.",
   "main": "index.js",
   "types": "index.d.ts",
