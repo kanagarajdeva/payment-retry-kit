@@ -9,7 +9,7 @@
     "index.d.ts"
   ],
   "scripts": {
-    "test": "node test.js"
+    "test": "vitest run"
   },
   "keywords": [
     "retry",
@@ -19,5 +19,8 @@
     "stripe"
   ],
   "author": "Deepasri Kanagaraj",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
 }

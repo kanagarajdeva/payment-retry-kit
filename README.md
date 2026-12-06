@@ -1,3 +1,5 @@
+![Node.js CI](https://github.com/kanagarajdeva/payment-retry-kit/actions/workflows/test.yml/badge.svg)
+
 # payment-retry-kit
 
 A zero-dependency utility for resilient retry logic with exponential backoff, specifically tailored for payment APIs.
